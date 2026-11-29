@@ -1,0 +1,11 @@
+{
+  "stock_counts": [45, 38],
+  "crisp_lengths": [130.0, 89.0],
+  "part_lengths": [15.0, 24.0],
+  "kit_counts": [9, 7],
+  "fuzzy_alpha_bar": [120.0, 90.0],
+  "fuzzy_c_bar": [2.0, 3.0],
+  "fuzzy_sigma": [1.0, 1.0],
+  "alpha_level": 0.8,
+  "weights": [0.5, 0.5]
+}
